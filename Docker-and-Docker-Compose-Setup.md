@@ -1,0 +1,12 @@
+The easiest way to run the Rebels Manager locally is to run the Docker containers.
+
+To set up the Rebels Manager locally with Docker, you need the following dependencies installed:
+
+* [Docker](https://www.docker.com/)
+* [Docker Compose](https://docs.docker.com/compose/)
+
+Deploy the Rebels Manager via docker-compose (in the directory to which you cloned the repository). This will take quite some time when run for the first time. Subsequent executions will be fast.
+
+`docker-compose up`
+
+Open the trusted endpoint http://localhost:3000
