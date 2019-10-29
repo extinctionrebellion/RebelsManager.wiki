@@ -8,6 +8,13 @@ To set up the Rebels Manager locally with Docker, you need the following depende
 Deploy the Rebels Manager via docker-compose (in the directory to which you cloned the repository). This will take quite some time when run for the first time. Subsequent executions will be fast.
 
 ```
+docker-compose run web bash
+bash-5.0# bundle
+bash-5.0# rails db:create db:migrate db:seed
+bash-5.0# exit
+```
+
+```
 docker-compose up
 ```
 
