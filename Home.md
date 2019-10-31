@@ -2,6 +2,15 @@ The project was started in May 2019 to meet Extinction Rebellion Belgium needs. 
 
 The current version allows local chapters coordinators to have a global view on their rebels, and synchronise email addresses with [Mailtrain](https://mailtrain.org/), an open source newsletter app. All coordinators use Mailtrain to send newsletters.
 
+## Backing this project 🌱
+
+This project will become XR strategy's cornerstone if we can make it a long-term project.
+
+* As an individual, back our project for $5/month
+* As a company or organisation, become a sponsor for $100/month
+
+Please go to our [Open Collective](https://opencollective.com/rebelsmanager) page and help us sustain our activities.
+
 ## Countries
 
 The Rebels Manager is currently used by:
@@ -18,11 +27,20 @@ We are using Mattermost for internal communication. If you are a contributor alr
 
 **Do you want to contribute to this project?** Please have a look at the [roles/skills we are looking for](https://github.com/extinctionrebellion/RebelsManager/wiki/Wanna-contribute%3F).
 
-## Backing this project 🌱
+## Demo
 
-This project will become XR strategy's cornerstone if we can make it a long-term project.
+You can give it a try on https://rebels-manager-demo.herokuapp.com.
 
-* As an individual, back our project for $5/month
-* As a company or organisation, become a sponsor for $100/month
+**Log in as a national coordinator**
 
-Please go to our [Open Collective](https://opencollective.com/rebelsmanager) page and help us sustain our activities.
+```
+Login: demo@organise.earth
+Password: demo123
+```
+
+**Log in as a local coordinator**
+
+```
+Login: local-group@organise.earth
+Password: demo123
+```
