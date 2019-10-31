@@ -1,4 +1,6 @@
-Welcome to the Rebels Manager wiki! We will do our best to explain what the Rebels Manager is (and is not) and how you can start using it in your country.
+The project was started in May 2019 to meet Extinction Rebellion Belgium needs. Local chapters were being initiated and there was no database, no way for coordinators to organise rebels. Using software like Action Network was not an option, as data would have been hosted in the USA on a shared application.
+
+The current version allows local chapters coordinators to have a global view on their rebels, and synchronise email addresses with [Mailtrain](https://mailtrain.org/), an open source newsletter app. All coordinators use Mailtrain to send newsletters.
 
 ## Countries
 
