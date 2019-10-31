@@ -26,7 +26,7 @@ We are looking for anyone who could recommend the open source project to many ex
 
 ## Project Coordination
 
-The project is currently coordinated by [@mhulet](https://github.com/mhulet). You can get in touch with him on xrGlobal's Mattermost (@jah-mali) or by email: jahmali@protonmail.com.
+The project is currently coordinated by [@mhulet](https://github.com/mhulet). You can get in touch with him on xrGlobal's Mattermost ([@jah-mali](https://organise.earth/xrglobal/messages/@jah-mali)) or by email: jahmali@protonmail.com.
 
 ### Mandate
 
