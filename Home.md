@@ -9,13 +9,13 @@ This project will become XR strategy's cornerstone if we can make it a long-term
 * As an individual, back our project for $5/month
 * As a company or organisation, become a sponsor for $100/month
 
-Please go to our [Open Collective](https://opencollective.com/rebelsmanager) page and help us sustain our activities.
+Please go to our [Open Collective page](https://opencollective.com/rebelsmanager) and help us sustain our activities.
 
 ## Countries
 
 The Rebels Manager is currently used by:
 
-* XR Belgium
+* [XR Belgium](https://www.extinctionrebellion.be)
 
 If you want to use the Rebels Manager in your country, please connect with us by email (it@extinctionrebellion.be) or on xrGlobal's Mattermost (@jah-mali).
 
