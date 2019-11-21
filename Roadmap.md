@@ -1,16 +1,16 @@
 ## May-September 2019
 _→ Develop first version for XR Belgium_
 
-* Rebels Manager is the current platform for XR Belgium
-* First open source contributions
-* Interest from XR IST (International Support Team), eager to help with recruitment and financing, and to have a dashboard giving them a global view of the rebellion activity
+* Rebels Manager is the current platform for XR Belgium ✔
+* First open source contributions ✔
+* Interest from XR IST (International Support Team), eager to help with recruitment and financing, and to have a dashboard giving them a global view of the rebellion activity ✔
 
 ## October 2019
 _→ Open for contributions_
 
-* Published the code on GitHub.com to get more open source contributions
-* Created an Open Collective, ready to accept financial contributions
-* Interest from other national branches (Sweden, Germany)
+* Published the code on GitHub.com to get more open source contributions ✔
+* Created an Open Collective, ready to accept financial contributions ✔
+* Interest from other national branches (Sweden, Germany) ✔
 
 ## December 2019
 _→ Focus on bringing more countries on board_
