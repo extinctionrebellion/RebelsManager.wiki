@@ -1,5 +1,7 @@
 Please read the [CONTRIBUTING](https://github.com/extinctionrebellion/RebelsManager/blob/master/CONTRIBUTING.md) document, and ping us if you feel it is not up-to-date anymore.
 
+
+
 ## Wanted!
 
 ### Ruby on Rails Developer
@@ -9,6 +11,8 @@ Please read the [CONTRIBUTING](https://github.com/extinctionrebellion/RebelsMana
 * Frontend and/or backend-oriented development
 * Availability: 2+ hours/week
 * No meetings, but you are warmly invited to our Monthly Update remote meetings
+
+Your contribution can take many forms, even if you are with us only for a couple of hours/week. We are looking for experienced developers to review code and mentor our team.
 
 ### Sysadmin
 
