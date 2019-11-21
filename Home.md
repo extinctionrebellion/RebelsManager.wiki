@@ -6,8 +6,8 @@ The current version allows local chapters coordinators to have a global view on 
 
 This project will become XR strategy's cornerstone if we can make it a long-term project.
 
-* As an individual, back our project for $5/month
-* As a company or organisation, become a sponsor for $100/month
+* As an individual, [back our project for $5/month](https://opencollective.com/rebelsmanager/contribute/backers-12107/checkout)
+* As a company or organisation, [become a sponsor for $100/month](https://opencollective.com/rebelsmanager/contribute/sponsors-12108/checkout)
 
 Please go to our [Open Collective page](https://opencollective.com/rebelsmanager) and help us sustain our activities.
 
@@ -19,7 +19,9 @@ The Rebels Manager is currently used by:
 
 If you want to use the Rebels Manager in your country, please connect with us by email (it@extinctionrebellion.be) or on xrGlobal's Mattermost (@jah-mali).
 
+***
 ![Decentralization](https://cloud.extinctionrebellion.be/index.php/apps/files_sharing/publicpreview/enS8pZK6tbMcbMS?x=1576&y=1186&a=true&file=Decentralization.png&scalingup=0)
+***
 
 ## Communication
 
