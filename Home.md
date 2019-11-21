@@ -29,20 +29,6 @@ We are using Mattermost for internal communication. If you are a contributor alr
 
 **Do you want to contribute to this project?** Please have a look at the [roles/skills we are looking for](https://github.com/extinctionrebellion/RebelsManager/wiki/Wanna-contribute%3F).
 
-## Demo
+## Demo and screenshots
 
-You can give it a try on https://rebels-manager-demo.herokuapp.com.
-
-**Log in as a national coordinator**
-
-```
-Login: demo@organise.earth
-Password: demo123
-```
-
-**Log in as a local coordinator**
-
-```
-Login: local-group@organise.earth
-Password: demo123
-```
+Please have a look at [our dedicated wiki page for demo and screenshots](https://github.com/extinctionrebellion/RebelsManager/wiki/Demo-and-Screenshots).
