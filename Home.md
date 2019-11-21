@@ -19,6 +19,8 @@ The Rebels Manager is currently used by:
 
 If you want to use the Rebels Manager in your country, please connect with us by email (it@extinctionrebellion.be) or on xrGlobal's Mattermost (@jah-mali).
 
+![Decentralization](https://cloud.extinctionrebellion.be/index.php/apps/files_sharing/publicpreview/enS8pZK6tbMcbMS?x=1576&y=1186&a=true&file=Decentralization.png&scalingup=0)
+
 ## Communication
 
 We are using Mattermost for internal communication. If you are a contributor already, please ping us at it@extinctionrebellion.be to be invited to our private channel.
