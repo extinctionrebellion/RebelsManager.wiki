@@ -35,6 +35,6 @@ We are using Mattermost for internal communication. If you are a contributor alr
 
 **Do you want to contribute to this project?** Please have a look at the [roles/skills we are looking for](https://github.com/extinctionrebellion/RebelsManager/wiki/Wanna-contribute%3F).
 
-## Demo and screenshots
+## Demo and screenshots 📸
 
 Please have a look at [our dedicated wiki page for demo and screenshots](https://github.com/extinctionrebellion/RebelsManager/wiki/Demo-and-Screenshots).
