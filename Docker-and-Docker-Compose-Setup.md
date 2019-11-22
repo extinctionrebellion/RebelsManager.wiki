@@ -1,3 +1,5 @@
+**This setup doesn't work. We are looking for Docker-friendly rebels to have a look at this with us: https://github.com/extinctionrebellion/RebelsManager/issues/120**
+
 The easiest way to run the Rebels Manager locally is to run the Docker containers.
 
 To set up the Rebels Manager locally with Docker, you need the following dependencies installed:
