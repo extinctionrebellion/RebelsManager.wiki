@@ -2,6 +2,10 @@ The project was started in May 2019 to meet Extinction Rebellion Belgium needs. 
 
 The current version allows local chapters coordinators to have a global view on their rebels, and synchronise email addresses with [Mailtrain](https://mailtrain.org/), an open source newsletter app. All coordinators use Mailtrain to send newsletters.
 
+## Stay up-to-date
+
+Feel free to [join our mailing list](https://subscribe.extinctionrebellion.be/subscription/V-vd9chMF?locale=en-US). We'll send a monthly email to let you know about how the Rebels Manager is making a real change.
+
 ## Backing this project 🌱
 
 This project will become XR strategy's cornerstone if we can make it a long-term project.
