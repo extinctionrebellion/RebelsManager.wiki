@@ -29,7 +29,7 @@ If you want to use the Rebels Manager in your country, please connect with us by
 
 ## Communication
 
-We are using Mattermost for internal communication. If you are a contributor already, please ping us at it@extinctionrebellion.be to be invited to our private channel.
+We are using Mattermost for internal communication. If you are a contributor already, please ping us at rebelsmanager@gmail.com to be invited to our private channel.
 
 ## Contributing 💚
 
