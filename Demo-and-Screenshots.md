@@ -26,6 +26,8 @@ Login: local-group@organise.earth
 Password: demo123
 ```
 
+> Are you a Rebel Integration coordinator? If you want to go through the demo with us, we can set up a Jitsi or Zoom call with you. Please email us at rebelsmanager@gmail.com.
+
 ## Screenshots
 
 Sorry for taking screenshots on a shiny virtual iPad 🙈
