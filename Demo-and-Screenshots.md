@@ -9,8 +9,8 @@ Available on https://rebels-manager-demo.herokuapp.com/join.
 **Log in as a national coordinator**
 
 ```
-Login: demo@organise.earth
-Password: demo123
+Login: admin@organise.earth
+Password: admin123
 ```
 
 This user account can access these pages:
@@ -23,7 +23,7 @@ This user account can access these pages:
 
 ```
 Login: local-group@organise.earth
-Password: demo123
+Password: admin123
 ```
 
 > Are you a Rebel Integration coordinator? If you want to go through the demo with us, we can set up a Jitsi or Zoom call with you. Please email us at rebelsmanager@gmail.com.
