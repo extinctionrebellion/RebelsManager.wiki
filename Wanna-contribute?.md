@@ -1,6 +1,6 @@
 Please read the [CONTRIBUTING](https://github.com/extinctionrebellion/RebelsManager/blob/master/CONTRIBUTING.md) document, and ping us if you feel it is not up-to-date anymore.
 
-
+First-time contribution to open source? [How to make your first GitHub pull request](https://flaviocopes.com/how-to-make-first-github-pull-request/).
 
 ## Wanted!
 
