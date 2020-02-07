@@ -1,4 +1,4 @@
-Planet Earth.
+Planet Earth.<br>
 February 7, 2020.
 
 After a first quarter hunting for contributors, making the project interesting on Github and speaking with a lot of XR coordinators around the world, we have to admit that it is not going as fast as required. Most of us are busy and trying to get out of the neoliberal world we are cogs of. It takes our time and our energy. We needed to find a way to get stronger, faster.
