@@ -14,19 +14,11 @@ First-time contribution to open source? [How to make your first GitHub pull requ
 
 Your contribution can take many forms, even if you are with us only for a couple of hours/week. We are looking for experienced developers to review code and mentor our team.
 
-### Sysadmin
-
-* Experience: 3+ years with Unix/Linux
-* Docker, IT security, performance, monitoring
-* Good writing skills for documenting procedures
-* Availability: 3+ hours/week
-* No meetings, but you are warmly invited to our Monthly Update remote meetings
-
-→ Contact us at it@extinctionrebellion.be
+→ Contact us at jahmali@protonmail.com
 
 ### Recruiter
 
-We are looking for anyone who could recommend the open source project to many experienced developers and sysadmins (during conferences/talks, in newsletters, Slack rooms, etc). Feel free to drop us an email at it@extinctionrebellion.be.
+We are looking for anyone who could recommend the open source project to many experienced developers and sysadmins (during conferences/talks, in newsletters, Slack rooms, etc). Feel free to drop us an email.
 
 ## Project Coordination
 
