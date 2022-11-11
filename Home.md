@@ -23,10 +23,6 @@ If you want to use the Rebels Manager in your country, please connect with us by
 ![Decentralization](https://cloud.extinctionrebellion.be/index.php/apps/files_sharing/publicpreview/TTddE5FZ7cES3P9?x=1576&y=1186&a=true&file=Decentralization.png&scalingup=0)
 ***
 
-## Communication
-
-We are using Mattermost for internal communication. If you are a contributor already, please ping us at rebelsmanager@gmail.com to be invited to our private channel.
-
 ## Contributing 💚
 
 **Do you want to contribute to this project?** Please have a look at the [roles/skills we are looking for](https://github.com/extinctionrebellion/RebelsManager/wiki/Wanna-contribute%3F).
